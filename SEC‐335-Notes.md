@@ -17,5 +17,4 @@
 5. Reporting
 * A) Difference between attackers and testers.
 
-==================================================================================
 
